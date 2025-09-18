@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #00b4db, #0083b0);
+  color: #fff;
+}
+
+.navbar {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.navele {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 30px;
+}
+
+.logo a {
+  font-size: 40px;
+  font-weight: 700;
+  color: #00ffcc;
+  text-decoration: none;
+}
+.education-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.education-card {
+  background-color: #f0f8ff;
+  color: #333;
+  padding: 20px;
+  border-left: 6px solid #00bcd4;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.education-card:hover {
+  transform: translateY(-5px);
+  background-color: #e0f7fa;
+}
+
+.education-card h3 {
+  margin-bottom: 10px;
+  color: #00796b;
+}
+
+.education-card p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+}
+
+li {
+  margin-left: 20px;
+}
+
+li a {
+  color: #fff176;
+  font-size: 18px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+li a:hover {
+  color: #ffeb3b;
+}
+
+img {
+  border-radius: 50%;
+  display: block;
+  margin: 20px auto 0 auto;
+  border: 5px solid #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: opacity 1s ease-in-out;
+}
+
+h1 {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  margin-top: 20px;
+}
+
+#home {
+  text-align: center;
+  padding: 50px;
+  background-color: #ffffff;
+  color: #333;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  margin: 30px auto;
+  max-width: 800px;
+  transition: opacity 1s ease-in-out;
+}
+
+#home a {
+  font-size: 18px;
+  color: #0066cc;
+  text-decoration: none;
+}
+
+#home a:hover {
+  text-decoration: underline;
+}
+
+#links {
+  text-align: center;
+  margin: 40px 0;
+  transition: opacity 1s ease-in-out;
+}
+
+#links h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.profile-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 0 20px;
+}
+
+.profile-card {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.linkedin {
+  background-color: #0e76a8;
+}
+.github {
+  background-color: #24292e;
+}
+.leetcode {
+  background-color: #ffa116;
+}
+.hackerrank {
+  background-color: #2ec866;
+}
+
+.info-section {
+  background: #ffffff;
+  color: #333;
+  margin: 40px auto;
+  padding: 30px;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.timeline li,
+.skills-list li {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.timeline span {
+  float: right;
+  color: #0077b5;
+}
